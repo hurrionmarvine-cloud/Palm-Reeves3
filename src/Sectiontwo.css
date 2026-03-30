@@ -1,0 +1,52 @@
+.fisrtbody{
+    background-color: blue;
+    margin-top: 20%;
+}
+.haed1{
+    text-align: center;
+    font-weight: 700;
+    font-family: "Plus Jakarta Sans", Sans-serif;
+    line-height: 1.6em;
+    font-size: xx-large;
+    letter-spacing:2px ;
+}
+.sect1{
+    background-color: aqua;
+    display: flex;
+}
+.sect2{
+    background-color: blueviolet;
+    width:30%;
+    height: 10%;
+    display: grid;
+    text-align: center;
+    margin-top: 7%;
+    margin-left: 9%;
+}
+.img1{
+    width: 90%;
+    margin-left: 10%;
+    margin-bottom: 15%;
+}
+.level1{
+     background-color: blueviolet;
+    width:30%;
+    height: 10%;
+    display: grid;
+    text-align: center;
+    margin-top: 7%;
+    margin-left: 9%;
+}
+.img2{
+    width: 150%;
+}
+.level2{
+    background-color: rgb(226, 128, 43);
+    width:40%;
+    height: 10%;
+    display: grid;
+    text-align: center;
+}
+.img3{
+    width: 150%;
+}

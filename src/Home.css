@@ -1,0 +1,91 @@
+.mothercon{
+     width: 100%;
+     height: 50vh;
+     background-image:url(../bgc.webp);
+     background-position: top right;
+     background-repeat: no-repeat;
+     background-size: contain;
+     display: flex;
+     justify-content: left;
+}
+
+.section2{
+    padding-left: 5%;
+    /* color: rgb(10, 10, 34);
+    font-family: "Plus Jakarta Sans", Sans-serif;
+    line-height: 1.7em;
+    font-size:20px ; */
+}
+.firsttext{
+    color: rgb(10, 10, 34);
+    font-family: "Plus Jakarta Sans", Sans-serif;
+    line-height: 1.2em;
+    font-size: 300%;
+}
+.secondtext{
+    font-family: "Plus Jakarta Sans", Sans-serif;
+    line-height: 1.6em;
+    color: rgb(10, 10, 34);
+    padding-top: 20px;
+}
+.buttoncon{
+    padding-top: 20px;
+    /* padding-bottom: 150%; */
+}
+.firstbutt{
+    margin-right: 10PX;
+    background-color: rgb(16, 217, 16);
+    border-radius: 5px;
+    border-color: white;
+    width: 150px;
+    height: 50px;
+    color: white;
+}
+.secondbutt{
+     margin-right: 0;
+    background-color: rgb(16, 217, 16);
+    border-radius: 5px;
+    border-color: white;
+    width: 150px;
+    height: 50px;
+    color: white;
+}
+.firstbutt:hover{
+    background-color: white;
+}
+.secondbutt:hover{
+    background-color: white;
+}
+.numbcon{
+    font-family: "Plus Jakarta Sans", Sans-serif;
+    display: flex;
+    padding-top: 20px;
+    /* margin-top: 150%; */
+}
+.fisrtnumb{
+    padding-left: 0%;
+}
+.secondnumb{
+    padding-left: 45px;
+}
+.prof{
+    font-family: "Plus Jakarta Sans", Sans-serif;
+    font-size: 11px;
+    display: flex;
+}
+.pro1{
+    padding-top: 5px;
+}
+.pro2{
+    padding-top: 5px;
+    padding-left: 20px;
+}
+.image{
+    width: 100%;
+    margin-left: 23%;
+    height: 180%;
+}
+.imagecon{
+    display: flex;
+     justify-content: left;
+}

@@ -1,0 +1,55 @@
+*{
+    margin:0;
+    padding:0;
+}
+.bodycon{
+    width: 100%;
+    height: 13vh;
+    display: flex;
+}
+.hdcons{
+    color: black;
+    font-family: sans-serif;
+
+}
+.middlediv{
+    width: 70%;
+    padding-top:15px ;
+}
+.hdlistcon{
+    display: flex;
+    justify-content: space-evenly;
+    list-style: none;
+}
+.leftdiv{
+    width:20% ;
+    padding-top:15px ;
+    padding-left: 5%;
+}
+.lists{
+    display: none;
+    list-style: none;
+    position: absolute;
+    bottom: unset;
+    right: 300px;
+    cursor: pointer;
+    border-radius:5px ;
+}
+.features:hover .lists{
+    display: grid;
+    grid-template-columns: repeat(3, minmax(150px, 1fr));
+    gap: 5px;
+    color: rgb(100, 100, 204);
+}
+.buttcon{
+    background-color: rgb(19, 190, 19);
+    width: 150px;
+    height: 50px;
+    border-radius: 7px;
+    border:white ;
+    font-weight: 200;
+    color:white ;
+}
+.button{
+    padding-right:30px ;
+}
